@@ -1,6 +1,6 @@
 /* =========================================================================
    NaJiB Blueprint — satu tema untuk najib97.github.io (hub) & semua landing produk
-   (Dompetku, dst). Dipakai lewat <link rel="stylesheet" href="https://najib97.github.io/ui/najib.css">.
+   (Coincide, dst). Dipakai lewat <link rel="stylesheet" href="https://najib97.github.io/ui/najib.css">.
    Tema terang/gelap disimpan di localStorage "theme" (domain sama → pilihan ikut di semua halaman).
    ========================================================================= */
 
@@ -37,7 +37,7 @@
   color-scheme: light;
 }
 
-/* ---------- huruf (sama dengan aplikasi Dompetku) ---------- */
+/* ---------- huruf (sama dengan aplikasi Coincide) ---------- */
 :root {
   --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
   --font-display: "Bricolage Grotesque", "Plus Jakarta Sans", system-ui, sans-serif;
