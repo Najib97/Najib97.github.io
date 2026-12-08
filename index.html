@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="google-site-verification" content="iHmZD5h_Bd_cBBsdsHTCS3GyatVcv_ClujmFGnZboXA" />
 <title>NaJiB. — Produk</title>
-<meta name="description" content="Aplikasi buatan Mochammad Miftachun Najib: Coincide (catatan keuangan PWA) dan FlipClock (jam flip clock untuk Windows &amp; Android)." />
+<meta name="description" content="Aplikasi buatan Mochammad Miftachun Najib: Coincide (catatan keuangan PWA), FlipClock (jam flip clock untuk Windows &amp; Android), dan Lega (pembersih RAM Chrome untuk Windows)." />
 <meta property="og:title" content="NaJiB. — Produk" />
-<meta property="og:description" content="Coincide, catatan keuangan PWA, dan FlipClock, jam flip clock untuk Windows &amp; Android." />
+<meta property="og:description" content="Coincide, catatan keuangan PWA; FlipClock, jam flip clock untuk Windows &amp; Android; dan Lega, widget pembersih RAM Chrome untuk Windows." />
 <meta property="og:image" content="https://coincide.my.id/images/dashboard-gelap.webp" />
 <meta name="theme-color" content="#0d2240" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -210,6 +210,17 @@
     .fd { width: 26px; height: 36px; font-size: 26px; } .fd.sm { width: 19px; height: 27px; font-size: 17px; }
   }
 
+  /* Lega: kapsul di panggung */
+  .st-lega { left: 22%; top: 0; }
+  .lg-pill { display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 20px; background: #05070c; color: #f8fafc; border: 1px solid rgba(148,163,184,.25);
+    font: 700 13.5px "Segoe UI", var(--font-body); white-space: nowrap; box-shadow: 0 20px 40px -16px rgba(3,10,24,.7); }
+  .lg-ring { width: 18px; height: 18px; border-radius: 50%; background: conic-gradient(#f59e0b 79%, #1f2a3d 0); -webkit-mask: radial-gradient(circle 5.5px, transparent 97%, #000); mask: radial-gradient(circle 5.5px, transparent 97%, #000); }
+  .lg-pill b { color: #f59e0b; } .lg-pill span { color: #94a3b8; font-weight: 600; }
+  .lg-pill em { width: 1px; height: 16px; background: #2a364d; margin: 0 2px; }
+  .lg-pill svg { width: 16px; height: 16px; color: #38bdf8; }
+  @media (max-width: 520px) { .st-lega { left: 8%; } .lg-pill { transform: scale(.85); transform-origin: left top; } }
+  @media (prefers-reduced-motion: no-preference) { .st-lega { animation: muncul 1s var(--ease-out) .65s both; } }
+
   /* kartu produk: miring 3D + kilau mengikuti kursor */
   .product .shot { transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
   .product .shot::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s;
@@ -282,6 +293,9 @@
     <div class="st-layer st-hp" data-depth="22">
       <div class="st-phone"><img src="https://coincide.my.id/images/hp-dash.webp" alt="" /></div>
     </div>
+    <div class="st-layer st-lega" data-depth="28">
+      <div class="lg-pill"><i class="lg-ring"></i><b>79%</b><span>RAM</span><em></em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><strong>Chrome 1.79 GB</strong></div>
+    </div>
     <div class="st-layer st-clock" data-depth="34">
       <div class="flip" data-flip>
         <span class="fd" data-d="0"><b>0</b></span><span class="fd" data-d="1"><b>0</b></span><i>:</i><span class="fd" data-d="2"><b>0</b></span><span class="fd" data-d="3"><b>0</b></span><i>:</i><span class="fd sm" data-d="4"><b>0</b></span><span class="fd sm" data-d="5"><b>0</b></span>
@@ -289,12 +303,12 @@
       <small class="flip-cap">Surabaya · WIB</small>
     </div>
   </div>
-  <div class="note" aria-hidden="true">ada 2, nambah terus ✏️<svg viewBox="0 0 60 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M50 2 C 44 20, 30 30, 8 34 M8 34 L 17 27 M8 34 L 18 39"/></svg></div>
+  <div class="note" aria-hidden="true">ada 3, nambah terus ✏️<svg viewBox="0 0 60 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M50 2 C 44 20, 30 30, 8 34 M8 34 L 17 27 M8 34 L 18 39"/></svg></div>
 </header>
 
 <main class="wrap">
   <section id="produk" class="sec">
-    <div class="sec-head reveal"><h2>Produk</h2><small>2 aplikasi</small></div>
+    <div class="sec-head reveal"><h2>Produk</h2><small>3 aplikasi</small></div>
 
     <div class="products">
       <article class="product reveal">
@@ -340,6 +354,28 @@
             <a class="btn btn-main" href="https://najib97.github.io/FlipClock-Download/">Lihat FlipClock <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             <a class="btn btn-line" href="https://github.com/Najib97/FlipClock-Download/releases/latest/download/FlipClock-Setup.exe">Windows</a>
             <a class="btn btn-line" href="https://github.com/Najib97/FlipClock-Download/releases/latest/download/FlipClock.apk">Android</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product reveal">
+        <a class="shot" href="https://najib97.github.io/Lega-Download/">
+          <div class="bar"><i></i><i></i><i></i><small>lega</small></div>
+          <img src="https://najib97.github.io/Lega-Download/images/dash-memory.png?v=1.0.1" alt="Dasbor Lega: RAM terpakai, RAM Chrome per jenis proses, dan tombol Bersihkan Chrome" loading="lazy" />
+        </a>
+        <div>
+          <div class="p-tag"><span class="chip acc">Windows</span><span class="chip">Gratis · tanpa iklan</span><span class="chip">v1.0</span></div>
+          <h3><img src="https://najib97.github.io/Lega-Download/images/icon.png" alt="" />Lega</h3>
+          <p class="desc"><i>Bikin PC lega lagi.</i> Kapsul kecil di tepi layar ala Dynamic Island yang membuka panel saat disorot. Fokusnya Chrome, si paling rakus RAM.</p>
+          <ul class="points">
+            <li style="--i:0">Bersihkan RAM Chrome tanpa menutup tab</li>
+            <li style="--i:1">Tidurkan tab yang lama tidak dibuka lewat ekstensi Lega Tabs</li>
+            <li style="--i:2">Mode Game, monitor sistem &amp; saran upgrade RAM</li>
+            <li style="--i:3">Pembersih disk, manajer startup, shortcut Ctrl+Alt</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-main" href="https://najib97.github.io/Lega-Download/">Lihat Lega <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn-line" href="https://github.com/Najib97/Lega-Download/releases/latest/download/Lega-Setup.exe">Windows</a>
           </div>
         </div>
       </article>
